@@ -7,3 +7,6 @@
 [submodule "docs/tutorial"]
 	path = docs/tutorial
 	url = https://github.com/quanttide/quanttide-tutorial-of-drama-production.git
+[submodule "assets/founder"]
+	path = assets/founder
+	url = https://github.com/quanttide/quanttide-drama-of-founder.git
