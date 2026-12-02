@@ -10,3 +10,6 @@
 [submodule "assets/founder"]
 	path = assets/founder
 	url = https://github.com/quanttide/quanttide-drama-of-founder.git
+[submodule "data/profile"]
+	path = data/profile
+	url = https://github.com/quanttide/quanttide-profile-of-drama-production.git
