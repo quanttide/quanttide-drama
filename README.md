@@ -9,6 +9,7 @@
 - `apps/qtdrama` — 业务入口站（量潮影视）：作品与教学资源
 - `data/context` — 影视制作记忆仓：待归位日志与素材 (git submodule → quanttide-context-of-drama-production)
 - `data/profile` — 影视制作档案：剧本、分镜、概念图与镜头 (git submodule → quanttide-profile-of-drama-production)
+- `data/library` — 影视制作图书馆：外部产品调研参考 (git submodule → quanttide-library-of-drama-production)
 - `assets/founder` — 创始人短剧作品（所有者 quanttide-founder，git submodule → quanttide-drama-of-founder）
 - `docs/tutorial` — 影视制作教程：留存率等制作指标与方法 (git submodule → quanttide-tutorial-of-drama-production)
 
