@@ -12,6 +12,7 @@
 - 注册 `assets/founder`（quanttide-drama-of-founder）：创始人短剧作品仓骨架
 - 中文命名改「影视制作」（原「戏剧制作」是舞台联想，与 AI 短剧/中长剧定位不符）；英文 drama-production 与仓名不变
 
+- `apps/qtcloud-drama` 的 provider 改回 Go：接口与桶布局不变，studio 不改；测试改 `go test`
 - 挂载 `apps/qtdrama` → qtdrama（量潮影视业务入口，参考 qtgame；作品与教学资源上架）
 
 ## [Unreleased]
