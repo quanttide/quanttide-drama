@@ -6,6 +6,7 @@
 
 ---
 
+- 注册 `apps/qtcloud-drama`（qtcloud-drama）：影视制作工作台（量潮影视云），首个 alpha 方向定为前期制作单
 - 注册 `data/library`（quanttide-library-of-drama-production）：影视制作图书馆，首个条目秘塔「全民开机」调研（qtcloud-drama studio 主要参考）
 - 注册 `data/profile`（quanttide-profile-of-drama-production）：影视制作档案仓，迁入职场言情两章制作档案（剧本、分镜、概念图、镜头）
 - 注册 `assets/founder`（quanttide-drama-of-founder）：创始人短剧作品仓骨架

@@ -16,3 +16,6 @@
 [submodule "data/library"]
 	path = data/library
 	url = https://github.com/quanttide/quanttide-library-of-drama-production.git
+[submodule "apps/qtcloud-drama"]
+	path = apps/qtcloud-drama
+	url = https://github.com/quanttide/qtcloud-drama.git
