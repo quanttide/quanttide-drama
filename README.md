@@ -13,6 +13,7 @@
 - `data/library` — 影视制作图书馆：外部产品调研参考 (git submodule → quanttide-library-of-drama-production)
 - `assets/founder` — 创始人短剧作品（所有者 quanttide-founder，git submodule → quanttide-drama-of-founder）
 - `docs/tutorial` — 影视制作教程：留存率等制作指标与方法 (git submodule → quanttide-tutorial-of-drama-production)
+- `docs/essay` — 影视制作札记：领域思考与工作流提案 (git submodule → quanttide-essay-of-drama-production)
 
 ## 许可
 
