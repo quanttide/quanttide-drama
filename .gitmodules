@@ -19,3 +19,6 @@
 [submodule "apps/qtcloud-drama"]
 	path = apps/qtcloud-drama
 	url = https://github.com/quanttide/qtcloud-drama.git
+[submodule "docs/essay"]
+	path = docs/essay
+	url = https://github.com/quanttide/quanttide-essay-of-drama-production.git
