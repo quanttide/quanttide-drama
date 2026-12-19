@@ -6,7 +6,6 @@
 
 ## 目录
 
-- `apps/qtdrama` — 业务入口站（量潮影视）：作品与教学资源
 - `apps/qtcloud-drama` — 影视制作工作台（量潮影视云）：剧本、场次与镜头的推进 (git submodule → qtcloud-drama)
 - `data/context` — 影视制作记忆仓：待归位日志与素材 (git submodule → quanttide-context-of-drama-production)
 - `data/profile` — 影视制作档案：剧本、分镜、概念图与镜头 (git submodule → quanttide-profile-of-drama-production)

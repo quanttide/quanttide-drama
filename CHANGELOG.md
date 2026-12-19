@@ -17,6 +17,7 @@
 - 挂载 `apps/qtdrama` → qtdrama（量潮影视业务入口，参考 qtgame；作品与教学资源上架）
 
 ## [Unreleased]
+- 卸载 `apps/qtdrama` 子模块（仓库移交 quanttide-archive 归档；`drama.quanttide.com` 下线，域名/DNS/OSS 桶已删除）
 - 注册 `data/context`（quanttide-context-of-drama-production）：影视制作记忆仓骨架；仓名由 quanttide-context-of-drama 更正
 - 注册 `docs/tutorial`（quanttide-tutorial-of-drama-production）：影视制作教程，首个条目 indicator/retention.md（留存率三层：点赞衰减、完播率、跳转率）
 
